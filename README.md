@@ -73,7 +73,7 @@ git -C vendor/motorola/camera lfs pull
 Clone directly into `vendor/motorola/camera`:
 
 ```bash
-git clone git@github.com:project-moon-gazer/vendor_motorola_camera.git vendor/motorola/camera --depth=1
+git clone https://github.com/AyakaUI/vendor_motorola_camera.git vendor/motorola/camera --depth=1
 cd vendor/motorola/camera
 git lfs pull
 cd ../../..
